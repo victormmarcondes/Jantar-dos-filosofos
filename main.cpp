@@ -1,6 +1,6 @@
 #include <bits/stdc++.h>
-#include "filosofo.h"
-#include "garfo.h"
+#include "include/filosofo.h"
+#include "include/garfo.h"
 
 #define N 5
 
