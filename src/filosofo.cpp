@@ -63,11 +63,12 @@ auto Filosofo::tentar_comer() -> void{
 }
 
 auto Filosofo::pensando() -> void{
+        std::this_thread::sleep_for(std::chrono::milliseconds(1000));
     while(1){
 
         set_estado(Filosofo::Estado::FOME);
 
-        //chama a tenta comer pra fazer o jogo com os mutexes
+            //chama a tenta comer pra fazer o jogo com os mutexes
         tentar_comer();
 
         set_estado(Filosofo::Estado::PENSANDO);
